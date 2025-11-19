@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file source-language="en" target-language="fr-FR" original="strings.json">
+    <body>
+
+      <trans-unit id="nav_menu_toggle"><source>Menu</source><target>Menu</target></trans-unit>
+      <trans-unit id="nav_home"><source>Home</source><target>Accueil</target></trans-unit>
+      <trans-unit id="nav_generic"><source>Generic Page</source><target>Page Générique</target></trans-unit>
+      <trans-unit id="nav_elements"><source>Elements Reference</source><target>Référence des Éléments</target></trans-unit>
+
+      <trans-unit id="header_title"><source>Massively</source><target>Massively</target></trans-unit>
+      <trans-unit id="header_subtitle"><source>A free, fully responsive HTML5 + CSS3 site template designed by HTML5 UP</source><target>Un modèle de site HTML5 + CSS3 gratuit et entièrement réactif conçu par HTML5 UP</target></trans-unit>
+      <trans-unit id="header_read_more"><source>Continue</source><target>Continuer</target></trans-unit>
+
+      <trans-unit id="post_featured_title"><source>This is Massively</source><target>Voici Massively</target></trans-unit>
+      <trans-unit id="post_featured_description"><source>A free, fully responsive HTML5 + CSS3 site template designed by HTML5 UP. Released under the Creative Commons license.</source><target>Un modèle HTML5 + CSS3 gratuit et réactif créé par HTML5 UP. Publié sous licence Creative Commons.</target></trans-unit>
+      <trans-unit id="post_featured_button"><source>Full Story</source><target>Lire l’histoire</target></trans-unit>
+
+      <trans-unit id="post_story_title_1"><source>Ipsum lorem dolor aliquam ante commodo magna</source><target>Ipsum lorem dolor aliquam ante commodo magna</target></trans-unit>
+      <trans-unit id="post_story_excerpt_1"><source>Feugiat interdum sed commodo ipsum consequat dolor nullam amet. Quam tortor lacus at urna condimentum lorem placerat.</source><target>Feugiat interdum sed commodo ipsum consequat dolor nullam amet. Quam tortor lacus à urna condimentum lorem placerat.</target></trans-unit>
+      <trans-unit id="post_story_button_1"><source>Full Story</source><target>Lire l’histoire</target></trans-unit>
+
+      <trans-unit id="post_story_title_2"><source>Feugiat lorem ipsum magna</source><target>Feugiat lorem ipsum magna</target></trans-unit>
+      <trans-unit id="post_story_excerpt_2"><source>Suspendisse amet commodo ipsum consequat dolor eget magna. Cras aliquet feugiat suscipit.</source><target>Suspendisse amet commodo ipsum consequat dolor eget magna. Cras aliquet feugiat suscipit.</target></trans-unit>
+      <trans-unit id="post_story_button_2"><source>Full Story</source><target>Lire l’histoire</target></trans-unit>
+
+      <trans-unit id="post_story_title_3"><source>Consequat dolor lorem ipsum</source><target>Consequat dolor lorem ipsum</target></trans-unit>
+      <trans-unit id="post_story_excerpt_3"><source>Aliquam blandit augue nibh. Duis dignissim, ligula ut rutrum volutpat, neque lectus.</source><target>Aliquam blandit augue nibh. Duis dignissim, ligula ut rutrum volutpat, neque lectus.</target></trans-unit>
+      <trans-unit id="post_story_button_3"><source>Full Story</source><target>Lire l’histoire</target></trans-unit>
+
+      <trans-unit id="footer_about_title"><source>About</source><target>À propos</target></trans-unit>
+      <trans-unit id="footer_about_text"><source>A free responsive site template designed by HTML5 UP. Built with HTML5, CSS3, and fully responsive design.</source><target>Un modèle de site réactif gratuit conçu par HTML5 UP. Construit avec HTML5, CSS3 et un design totalement adaptable.</target></trans-unit>
+
+      <trans-unit id="footer_contact_title"><source>Contact</source><target>Contact</target></trans-unit>
+      <trans-unit id="footer_contact_address"><source>1234 Somewhere Road #1234, Nashville, TN 00000</source><target>1234 Somewhere Road #1234, Nashville, TN 00000</target></trans-unit>
+      <trans-unit id="footer_contact_phone"><source>(000) 000-0000</source><target>(000) 000-0000</target></trans-unit>
+      <trans-unit id="footer_contact_email"><source>information@untitled.tld</source><target>information@untitled.tld</target></trans-unit>
+
+      <trans-unit id="footer_social_title"><source>Follow</source><target>Suivre</target></trans-unit>
+      <trans-unit id="footer_copy_right"><source>© Untitled. Design by HTML5 UP.</source><target>© Untitled. Conception : HTML5 UP.</target></trans-unit>
+
+      <trans-unit id="generic_header_title"><source>Generic Page</source><target>Page Générique</target></trans-unit>
+      <trans-unit id="generic_paragraph_1"><source>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis.</source><target>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis.</target></trans-unit>
+      <trans-unit id="generic_paragraph_2"><source>Mauris eleifend magna blandit, varius odio at, varius libero. Sed egestas odio sit amet sem.</source><target>Mauris eleifend magna blandit, varius odio at, varius libero. Sed egestas odio sit amet sem.</target></trans-unit>
+      <trans-unit id="generic_button"><source>Learn More</source><target>En savoir plus</target></trans-unit>
+
+      <trans-unit id="elements_header_title"><source>Elements Reference</source><target>Référence des Éléments</target></trans-unit>
+      <trans-unit id="elements_text_block"><source>This page demonstrates all the base HTML elements supported by this template.</source><target>Cette page présente tous les éléments HTML de base pris en charge par ce modèle.</target></trans-unit>
+      <trans-unit id="elements_table_title"><source>Sample Table</source><target>Tableau d’exemple</target></trans-unit>
+      <trans-unit id="elements_list_title"><source>Sample List</source><target>Liste d’exemple</target></trans-unit>
+
+    </body>
+  </file>
+</xliff>

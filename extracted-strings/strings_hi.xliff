@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file source-language="en" target-language="hi-IN" original="strings.json">
+    <body>
+
+      <trans-unit id="nav_menu_toggle"><source>Menu</source><target>मेनू</target></trans-unit>
+      <trans-unit id="nav_home"><source>Home</source><target>होम</target></trans-unit>
+      <trans-unit id="nav_generic"><source>Generic Page</source><target>सामान्य पृष्ठ</target></trans-unit>
+      <trans-unit id="nav_elements"><source>Elements Reference</source><target>एलिमेंट्स संदर्भ</target></trans-unit>
+
+      <trans-unit id="header_title"><source>Massively</source><target>मैस्सिवली</target></trans-unit>
+      <trans-unit id="header_subtitle"><source>A free, fully responsive HTML5 + CSS3 site template designed by HTML5 UP</source><target>HTML5 UP द्वारा डिज़ाइन किया गया एक निःशुल्क, पूरी तरह प्रतिक्रियाशील HTML5 + CSS3 साइट टेम्पलेट</target></trans-unit>
+      <trans-unit id="header_read_more"><source>Continue</source><target>जारी रखें</target></trans-unit>
+
+      <trans-unit id="post_featured_title"><source>This is Massively</source><target>यह है मैस्सिवली</target></trans-unit>
+      <trans-unit id="post_featured_description"><source>A free, fully responsive HTML5 + CSS3 site template designed by HTML5 UP. Released under the Creative Commons license.</source><target>HTML5 UP द्वारा बनाया गया एक निःशुल्क प्रतिक्रियाशील HTML5 + CSS3 टेम्पलेट। क्रिएटिव कॉमन्स लाइसेंस के अंतर्गत जारी किया गया।</target></trans-unit>
+      <trans-unit id="post_featured_button"><source>Full Story</source><target>पूरी कहानी</target></trans-unit>
+
+      <trans-unit id="post_story_title_1"><source>Ipsum lorem dolor aliquam ante commodo magna</source><target>इप्सम लोरेम डोलर अलिकम आंटे कॉमोडो मैग्ना</target></trans-unit>
+      <trans-unit id="post_story_excerpt_1"><source>Feugiat interdum sed commodo ipsum consequat dolor nullam amet. Quam tortor lacus at urna condimentum lorem placerat.</source><target>फ्यूगियट इंटरडम सेड कॉमोडो इप्सम कोंसेक्वाट डोलर नुल्लम आमेट। क्वाम टॉर्टर लाकुस एट उरना कोंडिमेंटुम लोरेम प्लेसेराट।</target></trans-unit>
+      <trans-unit id="post_story_button_1"><source>Full Story</source><target>पूरी कहानी</target></trans-unit>
+
+      <trans-unit id="post_story_title_2"><source>Feugiat lorem ipsum magna</source><target>फ्यूगियट लोरेम इप्सम मैग्ना</target></trans-unit>
+      <trans-unit id="post_story_excerpt_2"><source>Suspendisse amet commodo ipsum consequat dolor eget magna. Cras aliquet feugiat suscipit.</source><target>सुसपेंडिस्से आमेट कॉमोडो इप्सम कोंसेक्वाट डोलर इगेट मैग्ना। क्रास अलिक्वेट फ्यूगियट सुसिपिट।</target></trans-unit>
+      <trans-unit id="post_story_button_2"><source>Full Story</source><target>पूरी कहानी</target></trans-unit>
+
+      <trans-unit id="post_story_title_3"><source>Consequat dolor lorem ipsum</source><target>कोंसेक्वाट डोलर लोरेम इप्सम</target></trans-unit>
+      <trans-unit id="post_story_excerpt_3"><source>Aliquam blandit augue nibh. Duis dignissim, ligula ut rutrum volutpat, neque lectus.</source><target>अलिक्वम ब्लैंडिट ऑगुए निभ। दुइस डिग्निस्सिम, लिगुला उत रुट्रम वोलपट, नेक्वे लेक्टस।</target></trans-unit>
+      <trans-unit id="post_story_button_3"><source>Full Story</source><target>पूरी कहानी</target></trans-unit>
+
+      <trans-unit id="footer_about_title"><source>About</source><target>परिचय</target></trans-unit>
+      <trans-unit id="footer_about_text"><source>A free responsive site template designed by HTML5 UP. Built with HTML5, CSS3, and fully responsive design.</source><target>HTML5 UP द्वारा डिज़ाइन किया गया निःशुल्क प्रतिक्रियाशील साइट टेम्पलेट। HTML5, CSS3 और पूरी तरह प्रतिक्रियाशील डिज़ाइन के साथ बनाया गया।</target></trans-unit>
+
+      <trans-unit id="footer_contact_title"><source>Contact</source><target>संपर्क</target></trans-unit>
+      <trans-unit id="footer_contact_address"><source>1234 Somewhere Road #1234, Nashville, TN 00000</source><target>1234 समवेयर रोड #1234, नैशविल, TN 00000</target></trans-unit>
+      <trans-unit id="footer_contact_phone"><source>(000) 000-0000</source><target>(000) 000-0000</target></trans-unit>
+      <trans-unit id="footer_contact_email"><source>information@untitled.tld</source><target>information@untitled.tld</target></trans-unit>
+
+      <trans-unit id="footer_social_title"><source>Follow</source><target>फ़ॉलो करें</target></trans-unit>
+      <trans-unit id="footer_copy_right"><source>© Untitled. Design by HTML5 UP.</source><target>© अनटाइटल्ड। डिज़ाइन: HTML5 UP।</target></trans-unit>
+
+      <trans-unit id="generic_header_title"><source>Generic Page</source><target>सामान्य पृष्ठ</target></trans-unit>
+      <trans-unit id="generic_paragraph_1"><source>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis.</source><target>लोरेम इप्सम डोलर सिट आमेट, कौंसेक्टेचर एडिपिसिंग एलीट। दुइस डैपिबस रुट्रम फसिलिसिस।</target></trans-unit>
+      <trans-unit id="generic_paragraph_2"><source>Mauris eleifend magna blandit, varius odio at, varius libero. Sed egestas odio sit amet sem.</source><target>मौरिस एलिएफेंड मैग्ना ब्लैंडिट, वेरियस ओडियो एट, वेरियस लिबेरो। सेड एगेस्टास ओडियो सिट आमेट सेम।</target></trans-unit>
+      <trans-unit id="generic_button"><source>Learn More</source><target>और जानें</target></trans-unit>
+
+      <trans-unit id="elements_header_title"><source>Elements Reference</source><target>एलिमेंट्स संदर्भ</target></trans-unit>
+      <trans-unit id="elements_text_block"><source>This page demonstrates all the base HTML elements supported by this template.</source><target>यह पृष्ठ इस टेम्पलेट द्वारा समर्थित सभी बेस HTML तत्वों को दर्शाता है।</target></trans-unit>
+      <trans-unit id="elements_table_title"><source>Sample Table</source><target>नमूना तालिका</target></trans-unit>
+      <trans-unit id="elements_list_title"><source>Sample List</source><target>नमूना सूची</target></trans-unit>
+
+    </body>
+  </file>
+</xliff>

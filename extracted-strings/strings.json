@@ -1,0 +1,47 @@
+{
+  "nav_menu_toggle": "Menu",
+  "nav_home": "Home",
+  "nav_generic": "Generic Page",
+  "nav_elements": "Elements Reference",
+
+  "header_title": "Massively",
+  "header_subtitle": "A free, fully responsive HTML5 + CSS3 site template designed by HTML5 UP",
+  "header_read_more": "Continue",
+
+  "post_featured_title": "This is Massively",
+  "post_featured_description": "A free, fully responsive HTML5 + CSS3 site template designed by HTML5 UP. Released under the Creative Commons license.",
+  "post_featured_button": "Full Story",
+
+  "post_story_title_1": "Ipsum lorem dolor aliquam ante commodo magna",
+  "post_story_excerpt_1": "Feugiat interdum sed commodo ipsum consequat dolor nullam amet. Quam tortor lacus at urna condimentum lorem placerat.",
+  "post_story_button_1": "Full Story",
+
+  "post_story_title_2": "Feugiat lorem ipsum magna",
+  "post_story_excerpt_2": "Suspendisse amet commodo ipsum consequat dolor eget magna. Cras aliquet feugiat suscipit.",
+  "post_story_button_2": "Full Story",
+
+  "post_story_title_3": "Consequat dolor lorem ipsum",
+  "post_story_excerpt_3": "Aliquam blandit augue nibh. Duis dignissim, ligula ut rutrum volutpat, neque lectus.",
+  "post_story_button_3": "Full Story",
+
+  "footer_about_title": "About",
+  "footer_about_text": "A free responsive site template designed by HTML5 UP. Built with HTML5, CSS3, and fully responsive design.",
+
+  "footer_contact_title": "Contact",
+  "footer_contact_address": "1234 Somewhere Road #1234, Nashville, TN 00000",
+  "footer_contact_phone": "(000) 000-0000",
+  "footer_contact_email": "information@untitled.tld",
+
+  "footer_social_title": "Follow",
+  "footer_copy_right": "© Untitled. Design by HTML5 UP.",
+
+  "generic_header_title": "Generic Page",
+  "generic_paragraph_1": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis.",
+  "generic_paragraph_2": "Mauris eleifend magna blandit, varius odio at, varius libero. Sed egestas odio sit amet sem.",
+  "generic_button": "Learn More",
+
+  "elements_header_title": "Elements Reference",
+  "elements_text_block": "This page demonstrates all the base HTML elements supported by this template.",
+  "elements_table_title": "Sample Table",
+  "elements_list_title": "Sample List"
+}
